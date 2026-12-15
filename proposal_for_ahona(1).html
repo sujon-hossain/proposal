@@ -1,0 +1,1463 @@
+<title>For My Dearest Ahona ❤️ — Written in the Stars</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Great Vibes, Cormorant Garamond, Playfair Display, and Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Dreamy Love-Pink, Velvet Rose & Champagne Rose-Gold Palette */
+        :root {
+            --velvet-rose: #2b0918;
+            --pink-blush: #fff0f6;
+            --pink-petal: #ffb8d2;
+            --pink-rose: #ff6fa5;
+            --pink-deep: #c9184a;
+            --rose-gold: #f6c28b;
+            --pink-glow: rgba(255, 77, 109, 0.65);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at 20% 20%, rgba(255, 111, 165, 0.45) 0%, transparent 45%),
+                radial-gradient(circle at 80% 80%, rgba(255, 184, 210, 0.55) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255, 214, 224, 0.4) 0%, transparent 65%),
+                linear-gradient(135deg, #ffd6e7 0%, #ffb3d1 30%, #ff8cb8 65%, #e05780 100%);
+            background-size: 250% 250%;
+            animation: dreamyLoveNebula 16s ease infinite;
+            color: #4a071c;
+            user-select: none;
+        }
+
+        .font-script {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        .font-serif-elegant {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .font-poetic {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        @keyframes dreamyLoveNebula {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Intense 30-Second Surrounding Love-Pink Immersion */
+        body.celebration-active {
+            background:
+                radial-gradient(circle at 50% 50%, rgba(255, 240, 246, 0.55) 0%, transparent 55%),
+                linear-gradient(125deg, #ffccd5, #ff6fa5, #ff1e6e, #ff85a1, #ffb8d2, #ff477e);
+            background-size: 350% 350%;
+            animation: intenseLoveBloom 4.5s ease infinite;
+        }
+
+        @keyframes intenseLoveBloom {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Ambient Breathing Heart-Halo Behind the Letter Card */
+        #ambient-heart-halo {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            width: min(92vw, 680px);
+            height: min(92vw, 680px);
+            transform: translate(-50%, -50%);
+            background: radial-gradient(circle, rgba(255, 111, 165, 0.48) 0%, rgba(255, 184, 210, 0.25) 45%, transparent 72%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 5;
+            animation: haloBreathe 4.2s ease-in-out infinite;
+        }
+
+        @keyframes haloBreathe {
+            0%, 100% { transform: translate(-50%, -50%) scale(0.95); opacity: 0.78; }
+            50% { transform: translate(-50%, -50%) scale(1.08); opacity: 1; }
+        }
+
+        /* Surrounding 4-Edge Love-Pink Vignette & Border Glow */
+        #love-surround-aura {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 30;
+            transition: all 0.9s ease;
+            box-shadow:
+                inset 0 0 65px rgba(255, 77, 109, 0.42),
+                inset 0 0 130px rgba(255, 143, 171, 0.32);
+        }
+
+        #love-surround-aura.intense {
+            box-shadow:
+                inset 0 0 90px rgba(255, 10, 84, 0.85),
+                inset 0 0 175px rgba(255, 71, 126, 0.72),
+                inset 0 0 260px rgba(255, 133, 161, 0.62);
+            animation: surroundPulse 1.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes surroundPulse {
+            0% {
+                box-shadow:
+                    inset 0 0 75px rgba(255, 10, 84, 0.75),
+                    inset 0 0 150px rgba(255, 71, 126, 0.6),
+                    inset 0 0 220px rgba(255, 133, 161, 0.5);
+            }
+            100% {
+                box-shadow:
+                    inset 0 0 120px rgba(255, 10, 84, 0.95),
+                    inset 0 0 215px rgba(255, 71, 126, 0.84),
+                    inset 0 0 300px rgba(255, 133, 161, 0.74);
+            }
+        }
+
+        /* Glassmorphism Romantic Parchment Card with Rose-Gold Filigree */
+        .love-glass-card {
+            position: relative;
+            background: linear-gradient(165deg, rgba(255, 248, 251, 0.88) 0%, rgba(255, 232, 241, 0.82) 100%);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 2px solid rgba(255, 255, 255, 0.92);
+            box-shadow:
+                0 25px 60px rgba(138, 17, 58, 0.26),
+                0 0 45px rgba(255, 111, 165, 0.42),
+                inset 0 0 30px rgba(255, 255, 255, 0.85);
+            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease, box-shadow 0.6s ease;
+        }
+
+        .love-glass-card.finale-glow {
+            background: linear-gradient(165deg, rgba(255, 246, 250, 0.93) 0%, rgba(255, 224, 236, 0.89) 100%);
+            border: 2.5px solid rgba(255, 255, 255, 0.98);
+            box-shadow:
+                0 30px 75px rgba(164, 19, 60, 0.42),
+                0 0 65px rgba(255, 77, 109, 0.62),
+                inset 0 0 38px rgba(255, 194, 209, 0.8);
+        }
+
+        /* Delicate Rose-Gold Corner Ornaments */
+        .filigree-corner {
+            position: absolute;
+            width: 34px;
+            height: 34px;
+            pointer-events: none;
+            opacity: 0.72;
+        }
+        .filigree-tl { top: 12px; left: 12px; border-top: 2px solid #e11d48; border-left: 2px solid #e11d48; border-top-left-radius: 12px; }
+        .filigree-tr { top: 12px; right: 12px; border-top: 2px solid #e11d48; border-right: 2px solid #e11d48; border-top-right-radius: 12px; }
+        .filigree-bl { bottom: 12px; left: 12px; border-bottom: 2px solid #e11d48; border-left: 2px solid #e11d48; border-bottom-left-radius: 12px; }
+        .filigree-br { bottom: 12px; right: 12px; border-bottom: 2px solid #e11d48; border-right: 2px solid #e11d48; border-bottom-right-radius: 12px; }
+
+        /* Wax-Seal Crest for Prologue */
+        .wax-seal-crest {
+            background: radial-gradient(circle at 30% 30%, #ff4d6d 0%, #c9184a 65%, #800f2f 100%);
+            box-shadow:
+                0 10px 25px rgba(164, 19, 60, 0.45),
+                inset 0 2px 6px rgba(255, 204, 213, 0.7),
+                inset 0 -4px 8px rgba(89, 13, 34, 0.6);
+            border: 3px solid rgba(255, 214, 224, 0.65);
+        }
+
+        /* Step Transition Animations */
+        .step-enter {
+            animation: poeticReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes poeticReveal {
+            0% {
+                opacity: 0;
+                transform: translateY(28px) scale(0.94);
+                filter: blur(6px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+                filter: blur(0);
+            }
+        }
+
+        /* Heartbeat Animation */
+        .heart-beat {
+            display: inline-block;
+            animation: heartbeat 1.45s infinite ease-in-out;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            14% { transform: scale(1.24); }
+            28% { transform: scale(1); }
+            42% { transform: scale(1.18); }
+            70% { transform: scale(1); }
+        }
+
+        /* Shuttlecock Gentle Float Animation for Step 1 */
+        .shuttle-float {
+            animation: shuttleArc 3.2s ease-in-out infinite;
+        }
+
+        @keyframes shuttleArc {
+            0%, 100% { transform: translateY(0px) rotate(-14deg); }
+            50% { transform: translateY(-11px) rotate(14deg); }
+        }
+
+        /* Glowing Romantic Button */
+        .btn-love {
+            background: linear-gradient(135deg, #ff3366 0%, #ff6fa5 50%, #c9184a 100%);
+            background-size: 200% 200%;
+            color: #ffffff;
+            box-shadow: 0 12px 28px rgba(201, 24, 74, 0.45), 0 0 18px rgba(255, 111, 165, 0.55);
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-love:hover {
+            background-position: 100% 0%;
+            transform: translateY(-3px) scale(1.035);
+            box-shadow: 0 16px 36px rgba(201, 24, 74, 0.6), 0 0 28px rgba(255, 77, 109, 0.75);
+        }
+
+        .btn-love:active {
+            transform: translateY(0) scale(0.98);
+        }
+
+        /* Shimmer sweep on primary buttons */
+        .btn-love::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -75%;
+            width: 50%;
+            height: 200%;
+            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.45) 50%, rgba(255,255,255,0) 100%);
+            transform: rotate(25deg);
+            animation: shimmerSweep 3.2s infinite;
+        }
+
+        @keyframes shimmerSweep {
+            0% { left: -75%; }
+            45%, 100% { left: 135%; }
+        }
+
+        /* Secondary Soft Pink Button */
+        .btn-soft-pink {
+            background: rgba(255, 235, 242, 0.92);
+            border: 1.5px solid #ff8fab;
+            color: #9d174d;
+            transition: all 0.3s ease;
+        }
+
+        .btn-soft-pink:hover {
+            background: #ffd6e4;
+            transform: scale(1.03);
+        }
+
+        /* Particle Canvas */
+        #love-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        /* Progress Bar Glow */
+        .progress-pill {
+            transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Discreet Sender Corner Trigger */
+        #secret-sender-trigger {
+            opacity: 0.2;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        #secret-sender-trigger:hover {
+            opacity: 0.85;
+            transform: scale(1.15);
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-4 sm:p-6 relative">
+
+    <!-- Ambient Breathing Heart Halo -->
+    <div id="ambient-heart-halo"></div>
+
+    <!-- Full-Screen Particle Canvas for Floating Pink Hearts, Silk Rose Petals, Bokeh & Stardust -->
+    <canvas id="love-canvas"></canvas>
+
+    <!-- 4-Edge Surrounding Love-Pink Vignette & Aura -->
+    <div id="love-surround-aura"></div>
+
+    <!-- Discreet Bottom-Left Corner Button for Sender Setup & Live Tracker (Invisible to Ahona's eye) -->
+    <button id="secret-sender-trigger" type="button" title="Sender Notification Setup" aria-label="Sender Setup"
+        class="fixed bottom-3 left-3 z-50 w-7 h-7 rounded-full bg-white/40 backdrop-blur-sm border border-pink-200/50 flex items-center justify-center text-rose-700 text-xs cursor-pointer">
+        🔔
+    </button>
+
+    <!-- Sender Setup & Live Activity Monitor Modal (Hidden unless ?setup=1 or corner icon clicked) -->
+    <div id="sender-setup-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-rose-950/60 backdrop-blur-md">
+        <div class="bg-white/95 border-2 border-pink-300 rounded-3xl w-full max-w-lg max-h-[90vh] overflow-y-auto p-6 sm:p-7 shadow-2xl text-left text-rose-950">
+            <div class="flex items-center justify-between border-b border-pink-200 pb-3 mb-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-xl">💌</span>
+                    <h2 class="font-serif-elegant text-xl font-bold text-rose-800">Instant Notification Setup</h2>
+                </div>
+                <button id="close-setup-modal-btn" type="button" class="w-8 h-8 rounded-full bg-pink-100 hover:bg-pink-200 text-rose-700 font-bold flex items-center justify-center cursor-pointer">
+                    ✕
+                </button>
+            </div>
+
+            <p class="text-xs sm:text-sm text-rose-800/90 mb-4 leading-relaxed">
+                Get an <strong>instant notification on your phone or browser</strong> the exact second Ahona opens your link, reads each chapter, and clicks <strong>"YES, FOREVER!"</strong> — completely silent and invisible to her.
+            </p>
+
+            <!-- Step 1: Secret Notification Channel -->
+            <div class="bg-pink-50/90 border border-pink-200 rounded-2xl p-4 mb-4">
+                <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-xs font-bold uppercase tracking-wider text-rose-700">1. Your Private Alert Channel (Free & Instant)</span>
+                    <button id="regenerate-topic-btn" type="button" class="text-xs text-rose-600 underline hover:text-rose-800 cursor-pointer">New ID</button>
+                </div>
+                <div class="flex items-center gap-2 mb-2.5">
+                    <input id="notify-topic-input" type="text" readonly
+                        class="w-full bg-white border border-pink-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-mono text-rose-900 focus:outline-none" />
+                    <button id="test-notify-btn" type="button"
+                        class="shrink-0 bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold px-3.5 py-2.5 rounded-xl transition cursor-pointer">
+                        Test Alert 🔔
+                    </button>
+                </div>
+                <p id="test-notify-status" class="text-xs text-rose-600 hidden mb-2 font-medium"></p>
+                <div class="text-xs text-rose-800/85 space-y-1 bg-white/80 p-2.5 rounded-xl border border-pink-100">
+                    <p>📲 <strong>How to receive alerts on your phone/PC:</strong></p>
+                    <p>1. Open <a id="ntfy-channel-link" href="#" target="_blank" rel="noopener noreferrer" class="text-rose-600 font-semibold underline break-all">https://ntfy.sh/...</a> on your browser or install the free <strong>ntfy</strong> app (Android/iOS) and subscribe to the channel name above.</p>
+                    <p>2. Keep this tracker tab open or allow browser notifications on ntfy.sh.</p>
+                </div>
+            </div>
+
+            <!-- Step 2: Optional Discord / Custom Webhook -->
+            <div class="bg-pink-50/60 border border-pink-200 rounded-2xl p-4 mb-4">
+                <label for="webhook-url-input" class="block text-xs font-bold uppercase tracking-wider text-rose-700 mb-1.5">
+                    2. Optional Discord / Webhook URL
+                </label>
+                <input id="webhook-url-input" type="url" placeholder="https://discord.com/api/webhooks/... (Optional)"
+                    class="w-full bg-white border border-pink-300 rounded-xl px-3 py-2 text-xs text-rose-900 placeholder-rose-300 focus:outline-none focus:border-rose-500" />
+            </div>
+
+            <!-- Step 3: Copy Shareable Link for Ahona -->
+            <div class="bg-gradient-to-r from-rose-500 to-pink-500 rounded-2xl p-4 text-white mb-4 shadow-md">
+                <div class="text-xs font-bold uppercase tracking-wider text-pink-100 mb-1.5">
+                    3. Share This Link With Ahona 💖
+                </div>
+                <div class="flex items-center gap-2">
+                    <input id="share-url-input" type="text" readonly
+                        class="w-full bg-white/95 text-rose-950 rounded-xl px-3 py-2 text-xs font-mono focus:outline-none" />
+                    <button id="copy-share-link-btn" type="button"
+                        class="shrink-0 bg-rose-900 hover:bg-rose-950 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition cursor-pointer">
+                        Copy Link 📋
+                    </button>
+                </div>
+                <p id="copy-link-feedback" class="text-xs text-pink-100 mt-1.5 hidden font-medium">
+                    ✅ Copied! When Ahona opens this link, she will only see the romantic proposal while you get instant alerts.
+                </p>
+                <p id="local-file-warning" class="text-[11px] text-amber-100 mt-1.5 hidden">
+                    ⚠️ Note: You are viewing a local file. Host this HTML file online (e.g., GitHub Pages, Netlify, or Vercel) so Ahona can open it from her phone!
+                </p>
+            </div>
+
+            <!-- Live Activity Log -->
+            <div class="border border-pink-200 rounded-2xl p-3.5 bg-white">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-rose-700 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                        Live Activity Feed
+                    </span>
+                    <button id="clear-log-btn" type="button" class="text-[11px] text-rose-400 hover:text-rose-600 cursor-pointer">Clear</button>
+                </div>
+                <ul id="live-activity-log" class="space-y-1.5 max-h-36 overflow-y-auto text-xs text-rose-900">
+                    <li class="text-rose-400 italic">Waiting for Ahona to open the link...</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Top Floating Controls: Romantic Chime Audio Toggle & Step Indicator -->
+    <header class="fixed top-4 left-0 right-0 z-40 px-4 sm:px-8 flex items-center justify-between max-w-4xl mx-auto pointer-events-none">
+        <!-- Step Progress Dots -->
+        <div id="progress-container" class="pointer-events-auto flex items-center gap-1.5 bg-white/65 backdrop-blur-md px-3.5 py-2 rounded-full border border-pink-200 shadow-sm">
+            <span class="progress-pill w-2.5 h-2.5 rounded-full bg-pink-500" data-step="0"></span>
+            <span class="progress-pill w-2 h-2 rounded-full bg-pink-200" data-step="1"></span>
+            <span class="progress-pill w-2 h-2 rounded-full bg-pink-200" data-step="2"></span>
+            <span class="progress-pill w-2 h-2 rounded-full bg-pink-200" data-step="3"></span>
+            <span class="progress-pill w-2 h-2 rounded-full bg-pink-200" data-step="4"></span>
+            <span class="progress-pill w-2 h-2 rounded-full bg-pink-200" data-step="5"></span>
+            <span class="progress-pill w-2 h-2 rounded-full bg-pink-200" data-step="6"></span>
+        </div>
+
+        <!-- Ambient Romantic Music Toggle (Synthesized via Web Audio API) -->
+        <button id="audio-toggle-btn" type="button" aria-label="Toggle Romantic Music"
+            class="pointer-events-auto flex items-center gap-2 bg-white/75 hover:bg-white/95 backdrop-blur-md text-rose-700 font-medium text-xs sm:text-sm px-3.5 py-2 rounded-full border border-pink-200 shadow-sm transition-all cursor-pointer">
+            <span id="audio-icon" class="text-base">🎵</span>
+            <span id="audio-label">Play Melody</span>
+        </button>
+    </header>
+
+    <!-- 30-Second Surrounding Love-Pink Celebration Banner (Visible during 30s celebration) -->
+    <div id="celebration-status-bar" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-md bg-white/90 backdrop-blur-md border border-pink-300 rounded-full px-4 py-2 shadow-xl flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2 text-xs sm:text-sm font-medium text-rose-800">
+            <span class="heart-beat">💖</span>
+            <span id="celebration-text">30s of Pure Love Pink Surrounding You...</span>
+        </div>
+        <div class="flex items-center gap-2">
+            <span id="celebration-timer" class="text-xs font-bold text-rose-600 bg-pink-100 px-2.5 py-0.5 rounded-full">30s</span>
+            <button id="replay-celebration-btn" type="button" class="hidden text-xs font-semibold text-white bg-rose-500 hover:bg-rose-600 px-3 py-1 rounded-full transition cursor-pointer">
+                Replay ✨
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Interactive Confession Container -->
+    <main class="relative z-20 w-full max-w-xl mx-auto my-auto pt-12 pb-14">
+        <div id="story-card" class="love-glass-card rounded-3xl p-7 sm:p-10 md:p-12 text-center step-enter">
+            <!-- Dynamic Content Injected Here via JavaScript -->
+        </div>
+    </main>
+
+    <script>
+        /**
+         * ============================================================================
+         * 1. POETIC ROMANTIC STORY STEPS & CONFESSION DATA FOR AHONA
+         * ============================================================================
+         */
+        const storySteps = [
+            {
+                id: 0,
+                badge: "Sealed With All My Love",
+                iconHtml: `
+                    <div class="relative inline-flex items-center justify-center w-24 h-24 rounded-full wax-seal-crest mb-5">
+                        <span class="text-4xl heart-beat drop-shadow-md">💌</span>
+                        <span class="absolute -top-1 -right-1 text-xl animate-bounce">✨</span>
+                        <span class="absolute -bottom-1 -left-1 text-lg">🌸</span>
+                    </div>
+                `,
+                title: "To My Dearest Ahona ❤️",
+                message: "Inside this letter lies the quietest, truest truth of my soul—a story that began the moment my eyes met yours...",
+                subtext: "Hold my hand, take a deep breath, and open every page slowly.",
+                buttonText: "Break the Seal & Open My Heart 💌"
+            },
+            {
+                id: 1,
+                badge: "Chapter I • Where Forever Began",
+                iconHtml: `
+                    <div class="relative inline-flex items-center justify-center w-22 h-22 p-4 rounded-full bg-gradient-to-tr from-pink-200 via-rose-100 to-amber-50 border-2 border-pink-300 shadow-inner mb-5">
+                        <!-- Custom SVG Rose-Gold & Pink Badminton Shuttlecock with Beating Heart -->
+                        <svg class="w-12 h-12 shuttle-float text-rose-600" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 44L12 16L24 22L32 12L40 22L52 16L42 44H22Z" fill="#fff0f6" stroke="#e11d48" stroke-width="2.5" stroke-linejoin="round"/>
+                            <path d="M22 44H42V49C42 54.5228 37.5228 59 32 59C26.4772 59 22 54.5228 22 49V44Z" fill="#ff4d6d" stroke="#be123c" stroke-width="2.5"/>
+                            <path d="M32 35C32 35 26 31 26 27.5C26 25.8 27.3 24.5 29 24.5C30.2 24.5 31.3 25.2 32 26.2C32.7 25.2 33.8 24.5 35 24.5C36.7 24.5 38 25.8 38 27.5C38 31 32 35 32 35Z" fill="#ff4d6d"/>
+                        </svg>
+                        <span class="absolute -bottom-1 -right-1 text-xl heart-beat">💕</span>
+                    </div>
+                `,
+                title: "The First Glimpse",
+                message: "“I first saw you in our second semester while playing badminton.”",
+                subtext: "Time seemed to slow down—out of the entire world, my eyes only found you.",
+                buttonText: "Read What Happened Next ✨"
+            },
+            {
+                id: 2,
+                badge: "Chapter II • The Moment Everything Changed",
+                iconHtml: `
+                    <div class="relative inline-flex items-center justify-center w-22 h-22 p-4 rounded-full bg-gradient-to-tr from-pink-200 via-rose-100 to-amber-50 border-2 border-pink-300 shadow-inner mb-5">
+                        <span class="text-4xl heart-beat">💓</span>
+                        <span class="absolute -top-1 -left-1 text-lg">🌸</span>
+                        <span class="absolute -bottom-1 -right-1 text-lg">✨</span>
+                    </div>
+                `,
+                title: "Frozen in Starlight",
+                message: "“I never knew that moment would change my heart forever.”",
+                subtext: "One fleeting glance was all it took to turn an ordinary day into my favorite memory.",
+                buttonText: "Feel My Heartbeat 💓"
+            },
+            {
+                id: 3,
+                badge: "Chapter III • Surrendered to You",
+                iconHtml: `
+                    <div class="relative inline-flex items-center justify-center w-22 h-22 p-4 rounded-full bg-gradient-to-tr from-pink-200 via-rose-100 to-amber-50 border-2 border-pink-300 shadow-inner mb-5">
+                        <span class="text-4xl heart-beat">💘</span>
+                        <span class="absolute -bottom-1 -right-1 text-lg">🌹</span>
+                    </div>
+                `,
+                title: "Every Beat Whispers Your Name",
+                message: "“Since that day, my heart has never listened to me.”",
+                subtext: "In every quiet pause and every crowded room, my heart only leans toward you, Ahona.",
+                buttonText: "Walk With Me 💕"
+            },
+            {
+                id: 4,
+                badge: "Chapter IV • Hand in Hand",
+                iconHtml: `
+                    <div class="relative inline-flex items-center justify-center w-22 h-22 p-4 rounded-full bg-gradient-to-tr from-pink-200 via-rose-100 to-amber-50 border-2 border-pink-300 shadow-inner mb-5">
+                        <span class="text-4xl">🌹</span>
+                        <span class="absolute -top-1 -right-1 text-xl heart-beat">❤️</span>
+                    </div>
+                `,
+                title: "Our Unwritten Pages",
+                message: "“I want to write my life's story with your hand in mine.”",
+                subtext: "Through golden sunrises, rainy evenings, endless laughter, and growing old together.",
+                buttonText: "Across Every Universe 🌌"
+            },
+            {
+                id: 5,
+                badge: "Chapter V • My Eternal Vow",
+                iconHtml: `
+                    <div class="relative inline-flex items-center justify-center w-22 h-22 p-4 rounded-full bg-gradient-to-tr from-pink-200 via-rose-100 to-amber-50 border-2 border-pink-300 shadow-inner mb-5">
+                        <span class="text-4xl">🌌</span>
+                        <span class="absolute -bottom-1 -right-1 text-xl heart-beat">💞</span>
+                    </div>
+                `,
+                title: "Beyond Time & Space",
+                message: "“In every lifetime, every universe, and every version of me, I will always choose you.”",
+                subtext: "If I lived a thousand lives, I would search for you in every single one.",
+                buttonText: "Open My Forever Promise 💍"
+            }
+        ];
+
+        let currentStep = 0;
+        let hasAcceptedProposal = false;
+        let dodgeCount = 0;
+
+        /**
+         * ============================================================================
+         * 1B. SILENT REAL-TIME NOTIFICATION & LIVE TRACKER SYSTEM (ZERO-BACKEND)
+         * ============================================================================
+         */
+        const urlParams = new URLSearchParams(window.location.search);
+        const hashParams = new URLSearchParams(window.location.hash.replace(/^#/, ''));
+        const isSetupMode = urlParams.get('setup') === '1' || hashParams.get('setup') === '1';
+
+        const STORAGE_TOPIC_KEY = 'ahona_proposal_notify_topic';
+        const STORAGE_WEBHOOK_KEY = 'ahona_proposal_webhook_url';
+        const STORAGE_LOG_KEY = 'ahona_proposal_activity_log';
+        const sentMilestones = new Set();
+
+        function generateRandomTopic() {
+            const rand = Math.random().toString(36).substring(2, 8) + Math.floor(1000 + Math.random() * 9000);
+            return `love-ahona-${rand}`;
+        }
+
+        // Resolve notification topic from URL (when Ahona opens it) or localStorage (when sender configures it)
+        let activeNotifyTopic =
+            urlParams.get('notify') ||
+            hashParams.get('notify') ||
+            localStorage.getItem(STORAGE_TOPIC_KEY) ||
+            generateRandomTopic();
+
+        let activeWebhookUrl =
+            urlParams.get('wh') ||
+            hashParams.get('wh') ||
+            localStorage.getItem(STORAGE_WEBHOOK_KEY) ||
+            '';
+
+        localStorage.setItem(STORAGE_TOPIC_KEY, activeNotifyTopic);
+        if (activeWebhookUrl) {
+            localStorage.setItem(STORAGE_WEBHOOK_KEY, activeWebhookUrl);
+        }
+
+        function getDeviceSummary() {
+            const ua = navigator.userAgent || '';
+            const isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(ua);
+            const platform = /iPhone|iPad/i.test(ua)
+                ? 'iPhone/iPad'
+                : /Android/i.test(ua)
+                    ? 'Android'
+                    : /Windows/i.test(ua)
+                        ? 'Windows PC'
+                        : /Mac/i.test(ua)
+                            ? 'Mac'
+                            : 'Browser';
+            return `${isMobile ? '📱 Mobile' : '💻 Desktop'} (${platform})`;
+        }
+
+        function formatClockTime(dateObj = new Date()) {
+            return dateObj.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+        }
+
+        function appendActivityLog(text, timeStr = formatClockTime()) {
+            const logList = document.getElementById('live-activity-log');
+            if (!logList) return;
+
+            const existingLogs = JSON.parse(localStorage.getItem(STORAGE_LOG_KEY) || '[]');
+            existingLogs.unshift({ text, time: timeStr });
+            localStorage.setItem(STORAGE_LOG_KEY, JSON.stringify(existingLogs.slice(0, 30)));
+
+            renderActivityLog();
+        }
+
+        function renderActivityLog() {
+            const logList = document.getElementById('live-activity-log');
+            if (!logList) return;
+            const existingLogs = JSON.parse(localStorage.getItem(STORAGE_LOG_KEY) || '[]');
+            if (existingLogs.length === 0) {
+                logList.innerHTML = `<li class="text-rose-400 italic">Waiting for Ahona to open the link...</li>`;
+                return;
+            }
+            logList.innerHTML = existingLogs
+                .map(item => `
+                    <li class="flex items-start justify-between gap-2 bg-pink-50/70 px-2.5 py-1.5 rounded-lg border border-pink-100">
+                        <span class="font-medium text-rose-900">${item.text}</span>
+                        <span class="shrink-0 text-[10px] text-rose-500 font-mono">${item.time}</span>
+                    </li>
+                `)
+                .join('');
+        }
+
+        /**
+         * Silently dispatches a real-time push notification via ntfy.sh (and optional Discord webhook)
+         * Never displays errors or popups to Ahona.
+         */
+        async function sendSilentNotification(milestoneKey, title, message, priority = 'high', tags = 'heart,sparkling_heart') {
+            // Avoid duplicate alerts for the same milestone in one session
+            if (milestoneKey && sentMilestones.has(milestoneKey)) return;
+            if (milestoneKey) sentMilestones.add(milestoneKey);
+
+            // Don't trigger "opened" alerts while sender is configuring setup mode
+            if (isSetupMode && milestoneKey !== 'test_alert') return;
+
+            const deviceInfo = getDeviceSummary();
+            const fullMessage = `${message}\nDevice: ${deviceInfo} • Time: ${formatClockTime()}`;
+
+            appendActivityLog(`${title}`);
+
+            // 1. Zero-Backend Instant Push via ntfy.sh
+            if (activeNotifyTopic) {
+                try {
+                    fetch(`https://ntfy.sh/${encodeURIComponent(activeNotifyTopic)}`, {
+                        method: 'POST',
+                        headers: {
+                            'Title': title,
+                            'Priority': priority,
+                            'Tags': tags
+                        },
+                        body: fullMessage,
+                        keepalive: true
+                    }).catch(() => {});
+                } catch (e) {}
+            }
+
+            // 2. Optional Discord / Custom Webhook
+            if (activeWebhookUrl && activeWebhookUrl.startsWith('http')) {
+                try {
+                    fetch(activeWebhookUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            content: `**${title}**\n${fullMessage}`
+                        }),
+                        keepalive: true
+                    }).catch(() => {});
+                } catch (e) {}
+            }
+        }
+
+        // Listen for incoming live events from ntfy.sh SSE when Sender Modal is open
+        let ntfyEventSource = null;
+        function startLiveEventListener() {
+            if (ntfyEventSource) {
+                ntfyEventSource.close();
+            }
+            if (!activeNotifyTopic) return;
+            try {
+                ntfyEventSource = new EventSource(`https://ntfy.sh/${encodeURIComponent(activeNotifyTopic)}/sse`);
+                ntfyEventSource.onmessage = (event) => {
+                    try {
+                        const data = JSON.parse(event.data);
+                        if (data && data.event === 'message' && data.title) {
+                            appendActivityLog(`${data.title} (${data.message ? data.message.split('\n')[0] : ''})`);
+                        }
+                    } catch (err) {}
+                };
+            } catch (e) {}
+        }
+
+        function buildShareableLink() {
+            const baseUrl = window.location.origin + window.location.pathname;
+            const params = new URLSearchParams();
+            params.set('notify', activeNotifyTopic);
+            if (activeWebhookUrl) {
+                params.set('wh', activeWebhookUrl);
+            }
+            return `${baseUrl}?${params.toString()}`;
+        }
+
+        function syncSetupModalUI() {
+            const topicInput = document.getElementById('notify-topic-input');
+            const webhookInput = document.getElementById('webhook-url-input');
+            const shareInput = document.getElementById('share-url-input');
+            const ntfyLink = document.getElementById('ntfy-channel-link');
+            const localWarning = document.getElementById('local-file-warning');
+
+            topicInput.value = activeNotifyTopic;
+            webhookInput.value = activeWebhookUrl;
+            shareInput.value = buildShareableLink();
+            ntfyLink.href = `https://ntfy.sh/${encodeURIComponent(activeNotifyTopic)}`;
+            ntfyLink.textContent = `https://ntfy.sh/${activeNotifyTopic}`;
+
+            if (window.location.protocol === 'file:') {
+                localWarning.classList.remove('hidden');
+            } else {
+                localWarning.classList.add('hidden');
+            }
+
+            renderActivityLog();
+        }
+
+        function openSenderSetupModal() {
+            const modal = document.getElementById('sender-setup-modal');
+            modal.classList.remove('hidden');
+            syncSetupModalUI();
+            startLiveEventListener();
+        }
+
+        function closeSenderSetupModal() {
+            document.getElementById('sender-setup-modal').classList.add('hidden');
+        }
+
+        document.getElementById('secret-sender-trigger').addEventListener('click', openSenderSetupModal);
+        document.getElementById('close-setup-modal-btn').addEventListener('click', closeSenderSetupModal);
+
+        document.getElementById('regenerate-topic-btn').addEventListener('click', () => {
+            activeNotifyTopic = generateRandomTopic();
+            localStorage.setItem(STORAGE_TOPIC_KEY, activeNotifyTopic);
+            syncSetupModalUI();
+            startLiveEventListener();
+        });
+
+        document.getElementById('webhook-url-input').addEventListener('input', (e) => {
+            activeWebhookUrl = e.target.value.trim();
+            localStorage.setItem(STORAGE_WEBHOOK_KEY, activeWebhookUrl);
+            document.getElementById('share-url-input').value = buildShareableLink();
+        });
+
+        document.getElementById('test-notify-btn').addEventListener('click', () => {
+            const statusEl = document.getElementById('test-notify-status');
+            statusEl.textContent = `Sending test alert to "${activeNotifyTopic}"...`;
+            statusEl.classList.remove('hidden');
+
+            sentMilestones.delete('test_alert');
+            sendSilentNotification(
+                'test_alert',
+                '🔔 Test Alert: Ahona Proposal Ready!',
+                'Your instant notification channel is connected and working!',
+                'high',
+                'bell,heart'
+            );
+
+            setTimeout(() => {
+                statusEl.textContent = `✅ Test alert sent! Check your ntfy.sh tab or phone app.`;
+            }, 600);
+        });
+
+        document.getElementById('copy-share-link-btn').addEventListener('click', () => {
+            const shareInput = document.getElementById('share-url-input');
+            shareInput.select();
+            shareInput.setSelectionRange(0, 99999);
+            try {
+                document.execCommand('copy');
+            } catch (e) {}
+
+            const feedback = document.getElementById('copy-link-feedback');
+            feedback.classList.remove('hidden');
+            setTimeout(() => feedback.classList.add('hidden'), 5000);
+        });
+
+        document.getElementById('clear-log-btn').addEventListener('click', () => {
+            localStorage.removeItem(STORAGE_LOG_KEY);
+            renderActivityLog();
+        });
+
+        /**
+         * ============================================================================
+         * 2. LUSH WEB AUDIO API ROMANTIC PIANO & HARP SYNTHESIZER (NO EXTERNAL URLS)
+         * ============================================================================
+         */
+        let audioCtx = null;
+        let isMusicPlaying = false;
+        let melodyInterval = null;
+
+        function initAudioContext() {
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContextClass();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        function playRomanticPianoNote(freq, duration = 2.4, volume = 0.055, isBass = false) {
+            if (!isMusicPlaying || !audioCtx) return;
+            try {
+                const now = audioCtx.currentTime;
+                const osc = audioCtx.createOscillator();
+                const harmonic = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+
+                osc.type = isBass ? 'sine' : 'triangle';
+                osc.frequency.setValueAtTime(freq, now);
+
+                // Soft octave-up shimmer for harp/piano warmth
+                harmonic.type = 'sine';
+                harmonic.frequency.setValueAtTime(freq * 2, now);
+
+                const harmonicGain = audioCtx.createGain();
+                harmonicGain.gain.setValueAtTime(0.18, now);
+
+                gain.gain.setValueAtTime(0.0001, now);
+                gain.gain.exponentialRampToValueAtTime(volume, now + 0.06);
+                gain.gain.exponentialRampToValueAtTime(volume * 0.45, now + duration * 0.4);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+                osc.connect(gain);
+                harmonic.connect(harmonicGain);
+                harmonicGain.connect(gain);
+                gain.connect(audioCtx.destination);
+
+                osc.start(now);
+                harmonic.start(now);
+                osc.stop(now + duration + 0.08);
+                harmonic.stop(now + duration + 0.08);
+            } catch (e) {
+                // Fail silently if audio blocked
+            }
+        }
+
+        function playClickHeartSparkle(isGrandFinale = false) {
+            if (!audioCtx) return;
+            try {
+                const now = audioCtx.currentTime;
+                const notes = isGrandFinale
+                    ? [523.25, 659.25, 783.99, 987.77, 1046.50, 1318.51, 1567.98] // Lush Cmaj9 cascade
+                    : [523.25, 659.25, 783.99, 1046.50]; // Tender harp glissando
+                notes.forEach((freq, idx) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.065);
+                    gain.gain.setValueAtTime(0.0001, now + idx * 0.065);
+                    gain.gain.exponentialRampToValueAtTime(0.05, now + idx * 0.065 + 0.03);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.065 + 0.85);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now + idx * 0.065);
+                    osc.stop(now + idx * 0.065 + 0.9);
+                });
+            } catch (e) {}
+        }
+
+        function startRomanticMelody() {
+            initAudioContext();
+            isMusicPlaying = true;
+            document.getElementById('audio-icon').textContent = '🎶';
+            document.getElementById('audio-label').textContent = 'Melody On';
+
+            // Romantic Cmaj7 -> Am7 -> Fmaj7 -> G6 arpeggiated progression with warm bass roots
+            const progression = [
+                { note: 523.25, bass: 130.81 }, { note: 659.25 }, { note: 783.99 }, { note: 987.77 }, // Cmaj7
+                { note: 440.00, bass: 110.00 }, { note: 523.25 }, { note: 659.25 }, { note: 783.99 }, // Am7
+                { note: 349.23, bass: 174.61 }, { note: 440.00 }, { note: 523.25 }, { note: 659.25 }, // Fmaj7
+                { note: 392.00, bass: 196.00 }, { note: 493.88 }, { note: 587.33 }, { note: 659.25 }  // G6
+            ];
+            let step = 0;
+
+            const triggerStep = () => {
+                if (!isMusicPlaying) return;
+                const current = progression[step % progression.length];
+                if (current.bass) {
+                    playRomanticPianoNote(current.bass, 2.8, 0.045, true);
+                }
+                playRomanticPianoNote(current.note, 2.2, 0.045, false);
+                step++;
+            };
+
+            triggerStep();
+            melodyInterval = setInterval(triggerStep, 640);
+        }
+
+        function stopRomanticMelody() {
+            isMusicPlaying = false;
+            if (melodyInterval) clearInterval(melodyInterval);
+            document.getElementById('audio-icon').textContent = '🎵';
+            document.getElementById('audio-label').textContent = 'Play Melody';
+        }
+
+        document.getElementById('audio-toggle-btn').addEventListener('click', () => {
+            if (isMusicPlaying) {
+                stopRomanticMelody();
+            } else {
+                startRomanticMelody();
+            }
+        });
+
+        /**
+         * ============================================================================
+         * 3. DREAMY LOVE-PINK PARTICLE SYSTEM & 30-SECOND SURROUND CELEBRATION
+         * ============================================================================
+         */
+        const canvas = document.getElementById('love-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let celebrationActive = false;
+        let celebrationEndTime = 0;
+        let celebrationTimerInterval = null;
+
+        const lovePinkColors = [
+            '#ff0a54', '#ff477e', '#ff5c8a', '#ff6fa5',
+            '#ff85a1', '#ff99ac', '#fbb1bd', '#ffd6e0',
+            '#c9184a', '#ff4d6d', '#ffb8d2', '#ffe5ec'
+        ];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class LoveParticle {
+            constructor(options = {}) {
+                this.reset(options);
+            }
+
+            reset(options = {}) {
+                const isCelebration = options.celebration || celebrationActive;
+                const roll = Math.random();
+                this.type = options.type || (roll < 0.48 ? 'heart' : (roll < 0.78 ? 'petal' : (roll < 0.9 ? 'bokeh' : 'sparkle')));
+                this.color = lovePinkColors[Math.floor(Math.random() * lovePinkColors.length)];
+                this.size = this.type === 'bokeh'
+                    ? (Math.random() * 24 + 14)
+                    : (isCelebration ? (Math.random() * 17 + 9) : (Math.random() * 12 + 6));
+
+                if (options.burstX !== undefined && options.burstY !== undefined) {
+                    // Radial burst from center or click
+                    this.x = options.burstX;
+                    this.y = options.burstY;
+                    const angle = Math.random() * Math.PI * 2;
+                    const speed = Math.random() * 7.5 + 2.5;
+                    this.vx = Math.cos(angle) * speed;
+                    this.vy = Math.sin(angle) * speed - 1.5;
+                    this.gravity = 0.055;
+                    this.alpha = 1;
+                    this.decay = Math.random() * 0.011 + 0.0055;
+                    this.isBurst = true;
+                } else {
+                    // Ambient or surrounding perimeter spawn
+                    this.isBurst = false;
+                    if (isCelebration && Math.random() < 0.48) {
+                        // Spawn along all 4 edges to surround the viewport in love pink
+                        const edge = Math.floor(Math.random() * 4);
+                        if (edge === 0) {
+                            this.x = Math.random() * canvas.width;
+                            this.y = -15;
+                            this.vx = (Math.random() - 0.5) * 2.5;
+                            this.vy = Math.random() * 2.8 + 1.2;
+                        } else if (edge === 1) {
+                            this.x = Math.random() * canvas.width;
+                            this.y = canvas.height + 15;
+                            this.vx = (Math.random() - 0.5) * 2.5;
+                            this.vy = -(Math.random() * 3.2 + 1.5);
+                        } else if (edge === 2) {
+                            this.x = -15;
+                            this.y = Math.random() * canvas.height;
+                            this.vx = Math.random() * 2.8 + 1.2;
+                            this.vy = (Math.random() - 0.5) * 2.5;
+                        } else {
+                            this.x = canvas.width + 15;
+                            this.y = Math.random() * canvas.height;
+                            this.vx = -(Math.random() * 2.8 + 1.2);
+                            this.vy = (Math.random() - 0.5) * 2.5;
+                        }
+                    } else if (this.type === 'petal') {
+                        // Silk rose petals drift gently downward like a romantic breeze
+                        this.x = Math.random() * canvas.width;
+                        this.y = -20;
+                        this.vx = (Math.random() - 0.5) * 1.6;
+                        this.vy = Math.random() * 1.7 + 0.85;
+                    } else {
+                        this.x = Math.random() * canvas.width;
+                        this.y = canvas.height + 20;
+                        this.vx = (Math.random() - 0.5) * 1.4;
+                        this.vy = -(Math.random() * 2.1 + 0.85);
+                    }
+                    this.gravity = 0;
+                    this.alpha = this.type === 'bokeh' ? (Math.random() * 0.25 + 0.12) : (Math.random() * 0.55 + 0.4);
+                    this.decay = 0;
+                }
+
+                this.rotation = Math.random() * Math.PI * 2;
+                this.rotationSpeed = (Math.random() - 0.5) * 0.045;
+                this.wobble = Math.random() * Math.PI * 2;
+                this.wobbleSpeed = Math.random() * 0.038 + 0.014;
+            }
+
+            update() {
+                this.wobble += this.wobbleSpeed;
+                this.rotation += this.rotationSpeed;
+
+                if (this.isBurst) {
+                    this.vy += this.gravity;
+                    this.vx *= 0.985;
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    this.alpha -= this.decay;
+                    if (this.alpha <= 0) {
+                        return false;
+                    }
+                } else {
+                    this.x += this.vx + Math.sin(this.wobble) * 0.72;
+                    this.y += this.vy;
+
+                    if (
+                        this.y < -50 ||
+                        this.y > canvas.height + 50 ||
+                        this.x < -50 ||
+                        this.x > canvas.width + 50
+                    ) {
+                        this.reset();
+                    }
+                }
+                return true;
+            }
+
+            draw(ctx) {
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, Math.min(1, this.alpha));
+                ctx.translate(this.x, this.y);
+                ctx.rotate(this.rotation);
+
+                if (this.type === 'heart') {
+                    const s = this.size * 0.56;
+                    ctx.fillStyle = this.color;
+                    ctx.shadowColor = 'rgba(255, 77, 109, 0.5)';
+                    ctx.shadowBlur = 9;
+                    ctx.beginPath();
+                    ctx.moveTo(0, s * 0.35);
+                    ctx.bezierCurveTo(-s, -s * 0.6, -s * 1.8, s * 0.4, 0, s * 1.55);
+                    ctx.bezierCurveTo(s * 1.8, s * 0.4, s, -s * 0.6, 0, s * 0.35);
+                    ctx.fill();
+                } else if (this.type === 'petal') {
+                    const s = this.size * 0.68;
+                    ctx.fillStyle = this.color;
+                    ctx.beginPath();
+                    ctx.moveTo(0, -s);
+                    ctx.bezierCurveTo(s * 0.9, -s * 0.4, s * 0.9, s * 0.6, 0, s);
+                    ctx.bezierCurveTo(-s * 0.9, s * 0.6, -s * 0.9, -s * 0.4, 0, -s);
+                    ctx.fill();
+                } else if (this.type === 'bokeh') {
+                    const grad = ctx.createRadialGradient(0, 0, 0, 0, 0, this.size);
+                    grad.addColorStop(0, 'rgba(255, 240, 246, 0.85)');
+                    grad.addColorStop(0.5, 'rgba(255, 143, 171, 0.35)');
+                    grad.addColorStop(1, 'rgba(255, 111, 165, 0)');
+                    ctx.fillStyle = grad;
+                    ctx.beginPath();
+                    ctx.arc(0, 0, this.size, 0, Math.PI * 2);
+                    ctx.fill();
+                } else {
+                    // Luminous Stardust Sparkle
+                    const s = this.size * 0.52;
+                    ctx.fillStyle = '#fff5f8';
+                    ctx.shadowColor = '#ff4d6d';
+                    ctx.shadowBlur = 12;
+                    ctx.beginPath();
+                    for (let i = 0; i < 4; i++) {
+                        const angle = (i * Math.PI) / 2;
+                        ctx.lineTo(Math.cos(angle) * s * 1.45, Math.sin(angle) * s * 1.45);
+                        ctx.lineTo(Math.cos(angle + Math.PI / 4) * s * 0.35, Math.sin(angle + Math.PI / 4) * s * 0.35);
+                    }
+                    ctx.closePath();
+                    ctx.fill();
+                }
+
+                ctx.restore();
+            }
+        }
+
+        // Seed initial gentle floating love-pink particles
+        function initAmbientParticles() {
+            particles = [];
+            const initialCount = window.innerWidth < 640 ? 28 : 45;
+            for (let i = 0; i < initialCount; i++) {
+                const p = new LoveParticle();
+                p.y = Math.random() * canvas.height;
+                particles.push(p);
+            }
+        }
+
+        function spawnHeartBurst(x, y, count = 26) {
+            for (let i = 0; i < count; i++) {
+                particles.push(new LoveParticle({
+                    burstX: x,
+                    burstY: y,
+                    type: i % 3 === 0 ? 'sparkle' : 'heart',
+                    celebration: true
+                }));
+            }
+        }
+
+        /**
+         * Triggers the 30-Second Surrounding Love-Pink Celebration
+         */
+        function triggerThirtySecondLoveSurround(customLabel) {
+            celebrationActive = true;
+            celebrationEndTime = Date.now() + 30000; // Full 30 seconds (30,000ms)
+
+            document.body.classList.add('celebration-active');
+            document.getElementById('love-surround-aura').classList.add('intense');
+
+            const statusBar = document.getElementById('celebration-status-bar');
+            const timerBadge = document.getElementById('celebration-timer');
+            const replayBtn = document.getElementById('replay-celebration-btn');
+            const statusText = document.getElementById('celebration-text');
+
+            statusBar.classList.remove('hidden');
+            timerBadge.classList.remove('hidden');
+            replayBtn.classList.add('hidden');
+            statusText.textContent = customLabel || "Love-Pink Surrounding You Everywhere...";
+
+            // Boost ambient particle density for rich surrounding love-pink coverage
+            const targetAmbient = window.innerWidth < 640 ? 65 : 115;
+            while (particles.filter(p => !p.isBurst).length < targetAmbient) {
+                const p = new LoveParticle({ celebration: true });
+                p.y = Math.random() * canvas.height;
+                particles.push(p);
+            }
+
+            // Initial celebratory burst across screen center and corners
+            spawnHeartBurst(canvas.width * 0.5, canvas.height * 0.45, 45);
+            spawnHeartBurst(canvas.width * 0.15, canvas.height * 0.25, 22);
+            spawnHeartBurst(canvas.width * 0.85, canvas.height * 0.25, 22);
+            spawnHeartBurst(canvas.width * 0.2, canvas.height * 0.78, 22);
+            spawnHeartBurst(canvas.width * 0.8, canvas.height * 0.78, 22);
+
+            if (celebrationTimerInterval) clearInterval(celebrationTimerInterval);
+
+            celebrationTimerInterval = setInterval(() => {
+                const remainingMs = celebrationEndTime - Date.now();
+                if (remainingMs <= 0) {
+                    clearInterval(celebrationTimerInterval);
+                    celebrationActive = false;
+                    document.body.classList.remove('celebration-active');
+                    document.getElementById('love-surround-aura').classList.remove('intense');
+                    timerBadge.classList.add('hidden');
+                    replayBtn.classList.remove('hidden');
+                    statusText.textContent = "Forever Love-Pink for Ahona ❤️";
+
+                    // Trim ambient particles back to gentle baseline
+                    let nonBurstCount = 0;
+                    const maxGentle = window.innerWidth < 640 ? 28 : 45;
+                    particles = particles.filter(p => {
+                        if (p.isBurst) return true;
+                        nonBurstCount++;
+                        return nonBurstCount <= maxGentle;
+                    });
+                } else {
+                    const secLeft = Math.ceil(remainingMs / 1000);
+                    timerBadge.textContent = `${secLeft}s`;
+
+                    // Periodic gentle perimeter bursts during the 30 seconds
+                    if (Math.random() < 0.35) {
+                        const rx = Math.random() < 0.5 ? Math.random() * (canvas.width * 0.25) : canvas.width - Math.random() * (canvas.width * 0.25);
+                        const ry = Math.random() * canvas.height;
+                        spawnHeartBurst(rx, ry, 8);
+                    }
+                }
+            }, 350);
+        }
+
+        document.getElementById('replay-celebration-btn').addEventListener('click', () => {
+            playClickHeartSparkle();
+            triggerThirtySecondLoveSurround(
+                hasAcceptedProposal
+                    ? "She Said YES! Forever Love-Pink ❤️"
+                    : "Love-Pink Surrounding You Everywhere..."
+            );
+        });
+
+        // Main Canvas Animation Loop
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles = particles.filter(p => {
+                const alive = p.update();
+                if (alive) p.draw(ctx);
+                return alive;
+            });
+            requestAnimationFrame(animateParticles);
+        }
+
+        /**
+         * ============================================================================
+         * 4. STEP-BY-STEP INTERACTIVE RENDERING & GRAND PROPOSAL LOGIC
+         * ============================================================================
+         */
+        function updateProgressIndicators(stepIndex) {
+            const dots = document.querySelectorAll('.progress-pill');
+            dots.forEach((dot, idx) => {
+                if (idx === stepIndex) {
+                    dot.className = 'progress-pill w-6 h-2.5 rounded-full bg-rose-600 shadow-sm';
+                } else if (idx < stepIndex) {
+                    dot.className = 'progress-pill w-2.5 h-2.5 rounded-full bg-pink-400';
+                } else {
+                    dot.className = 'progress-pill w-2 h-2 rounded-full bg-pink-200';
+                }
+            });
+        }
+
+        function renderStoryStep(stepIndex) {
+            currentStep = stepIndex;
+            updateProgressIndicators(stepIndex);
+
+            const card = document.getElementById('story-card');
+            card.classList.remove('step-enter');
+            void card.offsetWidth; // Force reflow for smooth animation restart
+            card.classList.add('step-enter');
+
+            const cornerFiligreeHtml = `
+                <span class="filigree-corner filigree-tl"></span>
+                <span class="filigree-corner filigree-tr"></span>
+                <span class="filigree-corner filigree-bl"></span>
+                <span class="filigree-corner filigree-br"></span>
+            `;
+
+            if (stepIndex < storySteps.length) {
+                const step = storySteps[stepIndex];
+                card.classList.remove('finale-glow');
+
+                card.innerHTML = `
+                    ${cornerFiligreeHtml}
+
+                    <div class="inline-block px-4 py-1 rounded-full bg-pink-100/90 border border-pink-300 text-rose-700 text-xs font-semibold tracking-wider uppercase mb-5 shadow-2xs">
+                        ${step.badge}
+                    </div>
+
+                    <div>${step.iconHtml}</div>
+
+                    <h1 class="${step.id === 0 ? 'font-script text-5xl sm:text-6xl text-rose-700 drop-shadow-2xs' : 'font-serif-elegant text-2xl sm:text-3xl font-bold text-rose-800'} mb-4 leading-tight">
+                        ${step.title}
+                    </h1>
+
+                    <p class="${step.id === 0 ? 'font-poetic text-xl sm:text-2xl italic font-medium text-rose-900/95' : 'font-serif-elegant text-xl sm:text-2xl italic font-medium text-rose-950'} leading-relaxed mb-4 px-1">
+                        ${step.message}
+                    </p>
+
+                    <p class="font-poetic text-base sm:text-lg italic text-rose-700/90 mb-8">
+                        ${step.subtext}
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                        <button id="next-step-btn" type="button"
+                            class="btn-love w-full sm:w-auto px-8 py-3.5 rounded-full font-semibold text-base sm:text-lg tracking-wide cursor-pointer flex items-center justify-center gap-2">
+                            <span>${step.buttonText}</span>
+                        </button>
+                    </div>
+                `;
+
+                document.getElementById('next-step-btn').addEventListener('click', (e) => {
+                    // Auto-start gentle romantic melody on first interaction if not already started
+                    if (stepIndex === 0 && !isMusicPlaying) {
+                        startRomanticMelody();
+                    }
+                    playClickHeartSparkle(false);
+
+                    const rect = e.currentTarget.getBoundingClientRect();
+                    spawnHeartBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 26);
+
+                    // Silent milestone notifications as Ahona reads through each chapter
+                    const nextIdx = stepIndex + 1;
+                    if (nextIdx === 1) {
+                        sendSilentNotification(
+                            'chapter_1',
+                            '✨ Ahona broke the seal & started reading!',
+                            'She opened your letter and is reading Chapter I (Badminton memory).',
+                            'default',
+                            'sparkles,heart'
+                        );
+                    } else if (nextIdx >= 2 && nextIdx <= 5) {
+                        sendSilentNotification(
+                            `chapter_${nextIdx}`,
+                            `💕 Ahona is reading Chapter ${nextIdx}`,
+                            `She is reading "${storySteps[nextIdx].title}".`,
+                            'low',
+                            'two_hearts'
+                        );
+                    }
+
+                    renderStoryStep(nextIdx);
+                });
+            } else {
+                renderGrandFinale(card, cornerFiligreeHtml);
+            }
+        }
+
+        function renderGrandFinale(card, cornerFiligreeHtml = '') {
+            card.classList.add('finale-glow');
+
+            // Silent alert when Ahona reaches the final love letter & proposal question
+            sendSilentNotification(
+                'finale_reached',
+                '💗 Ahona reached your final love letter!',
+                'She is reading "I LOVE YOU, AHONA" and looking at the proposal question right now!',
+                'high',
+                'love_letter,heartpulse'
+            );
+
+            // Automatically start the 30-second love-pink surrounding celebration upon reaching the proposal!
+            triggerThirtySecondLoveSurround("30s of Pure Love Pink Surrounding You...");
+
+            card.innerHTML = `
+                ${cornerFiligreeHtml}
+
+                <div class="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-gradient-to-r from-pink-200 via-rose-200 to-pink-200 border border-pink-400 text-rose-800 text-xs font-bold tracking-widest uppercase mb-4 shadow-sm">
+                    <span>💍</span>
+                    <span>My Eternal Confession</span>
+                    <span>💍</span>
+                </div>
+
+                <!-- Ornate Glowing Love-Pink Declaration Frame -->
+                <div class="relative rounded-2xl bg-gradient-to-b from-white/95 to-pink-50/95 border-2 border-pink-300 p-5 sm:p-7 shadow-inner mb-6">
+                    <div class="font-script text-4xl sm:text-5xl text-rose-600 mb-3 drop-shadow-sm">
+                        "I LOVE YOU, AHONA.
+                    </div>
+
+                    <div class="space-y-3 font-serif-elegant text-base sm:text-lg text-rose-950 leading-relaxed">
+                        <p>
+                            In this lifetime, in every lifetime, and in every universe, my heart will always find its way back to you.
+                        </p>
+                        <p>
+                            You are my once-in-a-lifetime love, and I would choose you a million times over.
+                        </p>
+                        <p class="font-bold text-rose-700 text-lg sm:text-xl pt-1">
+                            Always you. Only you. Forever you."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Proposal Question & Interactive Buttons -->
+                <div id="proposal-action-area">
+                    <h2 class="font-serif-elegant text-xl sm:text-2xl font-bold text-rose-800 mb-5">
+                        Will you be mine forever, Ahona? <span class="heart-beat">💖</span>
+                    </h2>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 relative min-h-[56px]">
+                        <button id="yes-forever-btn" type="button"
+                            class="btn-love w-full sm:w-auto px-8 py-4 rounded-full font-bold text-base sm:text-lg tracking-wide cursor-pointer shadow-xl">
+                            YES, FOREVER! 💖
+                        </button>
+
+                        <button id="playful-no-btn" type="button"
+                            class="btn-soft-pink w-full sm:w-auto px-6 py-3.5 rounded-full font-medium text-sm sm:text-base cursor-pointer">
+                            Let me think... 🙈
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            const yesBtn = document.getElementById('yes-forever-btn');
+            const playfulBtn = document.getElementById('playful-no-btn');
+
+            yesBtn.addEventListener('click', (e) => {
+                hasAcceptedProposal = true;
+                playClickHeartSparkle(true);
+
+                // Urgent high-priority push notification when Ahona clicks YES!
+                sendSilentNotification(
+                    'said_yes',
+                    '💍💖 SHE SAID YES! Ahona clicked YES, FOREVER!',
+                    'Congratulations!! Ahona just accepted your proposal!',
+                    'urgent',
+                    'ring,heart_eyes,tada'
+                );
+
+                const rect = e.currentTarget.getBoundingClientRect();
+                spawnHeartBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 65);
+
+                // Re-trigger and intensify the full 30-second surrounding love-pink celebration!
+                triggerThirtySecondLoveSurround("She Said YES! Forever Starts Now, Ahona ❤️");
+
+                const actionArea = document.getElementById('proposal-action-area');
+                actionArea.innerHTML = `
+                    <div class="step-enter rounded-2xl bg-gradient-to-r from-rose-500 via-pink-500 to-rose-500 text-white p-5 sm:p-6 shadow-xl border-2 border-pink-200">
+                        <div class="text-3xl sm:text-4xl mb-2 heart-beat">💑💖💍</div>
+                        <h3 class="font-serif-elegant text-xl sm:text-2xl font-bold mb-1">
+                            She Said YES! Forever Starts Now, Ahona ❤️
+                        </h3>
+                        <p class="font-poetic text-base sm:text-lg italic text-pink-100">
+                            You just made me the luckiest soul in every universe. I love you endlessly, my Ahona!
+                        </p>
+                    </div>
+                `;
+            });
+
+            // Playful "Let me think..." button interaction
+            const playfulPhrases = [
+                "Are you sure? Look at my heart! 🥺",
+                "My heart only knows Ahona! 💕",
+                "Even the stars say we belong together ✨",
+                "My heart already says YES! 💕"
+            ];
+
+            playfulBtn.addEventListener('click', () => {
+                playClickHeartSparkle(false);
+                if (dodgeCount < playfulPhrases.length - 1) {
+                    playfulBtn.textContent = playfulPhrases[dodgeCount];
+                    dodgeCount++;
+                    const offsetX = (Math.random() - 0.5) * 24;
+                    const offsetY = (Math.random() - 0.5) * 14;
+                    playfulBtn.style.transform = `translate(${offsetX}px, ${offsetY}px)`;
+                } else {
+                    playfulBtn.style.transform = 'translate(0, 0)';
+                    playfulBtn.className = 'btn-love w-full sm:w-auto px-7 py-4 rounded-full font-bold text-base sm:text-lg cursor-pointer';
+                    playfulBtn.textContent = "My heart already says YES! 💕";
+                    playfulBtn.onclick = () => yesBtn.click();
+                }
+            });
+        }
+
+        // Allow tapping anywhere in the background to spawn cute floating love-pink hearts
+        document.addEventListener('click', (e) => {
+            if (e.target.closest('button')) return;
+            spawnHeartBurst(e.clientX, e.clientY, 10);
+        });
+
+        // Initialize on Window Load
+        window.onload = function () {
+            initAmbientParticles();
+            animateParticles();
+            renderStoryStep(0);
+
+            if (isSetupMode) {
+                openSenderSetupModal();
+            } else {
+                // Immediately notify you the exact second Ahona opens the website!
+                sendSilentNotification(
+                    'opened_link',
+                    '💌 Ahona just opened your proposal website!',
+                    'She just opened your special link and is on the welcome screen.',
+                    'high',
+                    'love_letter,heart'
+                );
+            }
+        };
+    </script>
+</body>
+</html>
