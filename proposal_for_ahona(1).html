@@ -1,4 +1,9 @@
-<title>For My Dearest Ahona ❤️ — Written in the Stars</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Dearest Ahona ❤️ — Written in the Stars</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Great Vibes, Cormorant Garamond, Playfair Display, and Poppins -->
@@ -279,7 +284,7 @@
             transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
         }
 
-        /* Discreet Sender Corner Trigger */
+        /* Discreet Sender Corner Trigger (Hidden automatically when ?notify= is present) */
         #secret-sender-trigger {
             opacity: 0.2;
             transition: opacity 0.3s ease, transform 0.3s ease;
@@ -301,7 +306,7 @@
     <!-- 4-Edge Surrounding Love-Pink Vignette & Aura -->
     <div id="love-surround-aura"></div>
 
-    <!-- Discreet Bottom-Left Corner Button for Sender Setup & Live Tracker (Invisible to Ahona's eye) -->
+    <!-- Discreet Bottom-Left Corner Button for Sender Setup & Live Tracker (Hidden from Ahona when ?notify= is used) -->
     <button id="secret-sender-trigger" type="button" title="Sender Notification Setup" aria-label="Sender Setup"
         class="fixed bottom-3 left-3 z-50 w-7 h-7 rounded-full bg-white/40 backdrop-blur-sm border border-pink-200/50 flex items-center justify-center text-rose-700 text-xs cursor-pointer">
         🔔
@@ -313,7 +318,7 @@
             <div class="flex items-center justify-between border-b border-pink-200 pb-3 mb-4">
                 <div class="flex items-center gap-2">
                     <span class="text-xl">💌</span>
-                    <h2 class="font-serif-elegant text-xl font-bold text-rose-800">Instant Notification Setup</h2>
+                    <h2 class="font-serif-elegant text-xl font-bold text-rose-800">Instant Notification & WhatsApp Setup</h2>
                 </div>
                 <button id="close-setup-modal-btn" type="button" class="w-8 h-8 rounded-full bg-pink-100 hover:bg-pink-200 text-rose-700 font-bold flex items-center justify-center cursor-pointer">
                     ✕
@@ -327,7 +332,7 @@
             <!-- Step 1: Secret Notification Channel -->
             <div class="bg-pink-50/90 border border-pink-200 rounded-2xl p-4 mb-4">
                 <div class="flex items-center justify-between mb-1.5">
-                    <span class="text-xs font-bold uppercase tracking-wider text-rose-700">1. Your Private Alert Channel (Free & Instant)</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-rose-700">1. Your Private Alert Channel (ntfy.sh)</span>
                     <button id="regenerate-topic-btn" type="button" class="text-xs text-rose-600 underline hover:text-rose-800 cursor-pointer">New ID</button>
                 </div>
                 <div class="flex items-center gap-2 mb-2.5">
@@ -346,19 +351,31 @@
                 </div>
             </div>
 
-            <!-- Step 2: Optional Discord / Custom Webhook -->
+            <!-- Step 2: Direct WhatsApp Profile Link or Phone Number -->
+            <div class="bg-emerald-50/85 border border-emerald-200 rounded-2xl p-4 mb-4">
+                <label for="whatsapp-profile-input" class="block text-xs font-bold uppercase tracking-wider text-emerald-800 mb-1.5">
+                    2. Your Direct WhatsApp Profile Link (15s Auto-Redirect After "YES") 💬
+                </label>
+                <input id="whatsapp-profile-input" type="text" placeholder="https://wa.me/qr/YOUR_CODE or 88017XXXXXXXX"
+                    class="w-full bg-white border border-emerald-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-mono text-emerald-950 focus:outline-none focus:border-emerald-500" />
+                <p class="text-[11px] text-emerald-800/85 mt-1.5">
+                    Paste your direct WhatsApp profile link (e.g., <code class="font-mono">https://wa.me/qr/...</code> or <code class="font-mono">https://wa.me/8801...</code>) or your WhatsApp number with country code. Opens your profile cleanly with no pre-filled text.
+                </p>
+            </div>
+
+            <!-- Step 3: Optional Discord / Custom Webhook -->
             <div class="bg-pink-50/60 border border-pink-200 rounded-2xl p-4 mb-4">
                 <label for="webhook-url-input" class="block text-xs font-bold uppercase tracking-wider text-rose-700 mb-1.5">
-                    2. Optional Discord / Webhook URL
+                    3. Optional Discord / Webhook URL
                 </label>
                 <input id="webhook-url-input" type="url" placeholder="https://discord.com/api/webhooks/... (Optional)"
                     class="w-full bg-white border border-pink-300 rounded-xl px-3 py-2 text-xs text-rose-900 placeholder-rose-300 focus:outline-none focus:border-rose-500" />
             </div>
 
-            <!-- Step 3: Copy Shareable Link for Ahona -->
+            <!-- Step 4: Copy Shareable Link for Ahona -->
             <div class="bg-gradient-to-r from-rose-500 to-pink-500 rounded-2xl p-4 text-white mb-4 shadow-md">
                 <div class="text-xs font-bold uppercase tracking-wider text-pink-100 mb-1.5">
-                    3. Share This Link With Ahona 💖
+                    4. Share This Link With Ahona 💖
                 </div>
                 <div class="flex items-center gap-2">
                     <input id="share-url-input" type="text" readonly
@@ -437,7 +454,16 @@
     <script>
         /**
          * ============================================================================
-         * 1. POETIC ROMANTIC STORY STEPS & CONFESSION DATA FOR AHONA
+         * 1A. DIRECT WHATSAPP PROFILE CONFIGURATION (NO PRE-FILLED TEXT)
+         * ============================================================================
+         * Hardcoded to your WhatsApp number (+880182641093). You can also edit it
+         * anytime inside ?setup=1 if you need to add a missing digit or change it.
+         */
+        const WHATSAPP_PROFILE_URL = 'https://wa.me/880182641093';
+
+        /**
+         * ============================================================================
+         * 1B. POETIC ROMANTIC STORY STEPS & CONFESSION DATA FOR AHONA
          * ============================================================================
          */
         const storySteps = [
@@ -537,32 +563,54 @@
         let currentStep = 0;
         let hasAcceptedProposal = false;
         let dodgeCount = 0;
+        let whatsappRedirectInterval = null;
 
         /**
          * ============================================================================
-         * 1B. SILENT REAL-TIME NOTIFICATION & LIVE TRACKER SYSTEM (ZERO-BACKEND)
+         * 2. SILENT REAL-TIME NOTIFICATION & WHATSAPP REDIRECT HELPER
          * ============================================================================
          */
         const urlParams = new URLSearchParams(window.location.search);
         const hashParams = new URLSearchParams(window.location.hash.replace(/^#/, ''));
-        const isSetupMode = urlParams.get('setup') === '1' || hashParams.get('setup') === '1';
+        const notifyFromUrl = urlParams.get('notify') || hashParams.get('notify');
+        const waFromUrl = urlParams.get('wa') || hashParams.get('wa');
+        const isSetupMode = (urlParams.get('setup') === '1' || hashParams.get('setup') === '1') && !notifyFromUrl;
 
         const STORAGE_TOPIC_KEY = 'ahona_proposal_notify_topic';
+        const STORAGE_WA_KEY = 'ahona_proposal_whatsapp_profile';
         const STORAGE_WEBHOOK_KEY = 'ahona_proposal_webhook_url';
         const STORAGE_LOG_KEY = 'ahona_proposal_activity_log';
         const sentMilestones = new Set();
+
+        function normalizeWhatsappProfileInput(raw) {
+            const trimmed = (raw || '').trim();
+            if (!trimmed) return '';
+            // If user entered a full WhatsApp URL (e.g. https://wa.me/qr/... or https://wa.me/880...), strip query params cleanly
+            if (/^https?:\/\//i.test(trimmed)) {
+                return trimmed.split('?')[0];
+            }
+            if (/^(wa\.me|api\.whatsapp\.com)\//i.test(trimmed)) {
+                return `https://${trimmed.split('?')[0]}`;
+            }
+            // Otherwise treat as phone number with country code
+            const digits = trimmed.replace(/[^\d]/g, '');
+            return digits ? `https://wa.me/${digits}` : '';
+        }
 
         function generateRandomTopic() {
             const rand = Math.random().toString(36).substring(2, 8) + Math.floor(1000 + Math.random() * 9000);
             return `love-ahona-${rand}`;
         }
 
-        // Resolve notification topic from URL (when Ahona opens it) or localStorage (when sender configures it)
         let activeNotifyTopic =
-            urlParams.get('notify') ||
-            hashParams.get('notify') ||
+            notifyFromUrl ||
             localStorage.getItem(STORAGE_TOPIC_KEY) ||
             generateRandomTopic();
+
+        let activeWhatsappProfile =
+            normalizeWhatsappProfileInput(waFromUrl) ||
+            normalizeWhatsappProfileInput(localStorage.getItem(STORAGE_WA_KEY)) ||
+            normalizeWhatsappProfileInput(WHATSAPP_PROFILE_URL);
 
         let activeWebhookUrl =
             urlParams.get('wh') ||
@@ -571,8 +619,25 @@
             '';
 
         localStorage.setItem(STORAGE_TOPIC_KEY, activeNotifyTopic);
+        if (activeWhatsappProfile && !activeWhatsappProfile.includes('8801XXXXXXXXX')) {
+            localStorage.setItem(STORAGE_WA_KEY, activeWhatsappProfile);
+        }
         if (activeWebhookUrl) {
             localStorage.setItem(STORAGE_WEBHOOK_KEY, activeWebhookUrl);
+        }
+
+        function getWhatsAppRedirectUrl() {
+            const normalized = normalizeWhatsappProfileInput(activeWhatsappProfile);
+            if (!normalized || normalized.includes('8801XXXXXXXXX')) {
+                return 'https://wa.me/';
+            }
+            return normalized;
+        }
+
+        // Hide the discreet bottom-left setup trigger completely when Ahona opens the ?notify= link
+        const secretTriggerBtn = document.getElementById('secret-sender-trigger');
+        if (notifyFromUrl && secretTriggerBtn) {
+            secretTriggerBtn.classList.add('hidden');
         }
 
         function getDeviceSummary() {
@@ -628,7 +693,6 @@
          * Never displays errors or popups to Ahona.
          */
         async function sendSilentNotification(milestoneKey, title, message, priority = 'high', tags = 'heart,sparkling_heart') {
-            // Avoid duplicate alerts for the same milestone in one session
             if (milestoneKey && sentMilestones.has(milestoneKey)) return;
             if (milestoneKey) sentMilestones.add(milestoneKey);
 
@@ -695,7 +759,11 @@
             const baseUrl = window.location.origin + window.location.pathname;
             const params = new URLSearchParams();
             params.set('notify', activeNotifyTopic);
-            if (activeWebhookUrl) {
+            const normalizedWa = normalizeWhatsappProfileInput(activeWhatsappProfile);
+            if (normalizedWa && !normalizedWa.includes('8801XXXXXXXXX')) {
+                params.set('wa', normalizedWa);
+            }
+            if (activeWebhookUrl && activeWebhookUrl.startsWith('http')) {
                 params.set('wh', activeWebhookUrl);
             }
             return `${baseUrl}?${params.toString()}`;
@@ -703,12 +771,16 @@
 
         function syncSetupModalUI() {
             const topicInput = document.getElementById('notify-topic-input');
+            const waInput = document.getElementById('whatsapp-profile-input');
             const webhookInput = document.getElementById('webhook-url-input');
             const shareInput = document.getElementById('share-url-input');
             const ntfyLink = document.getElementById('ntfy-channel-link');
             const localWarning = document.getElementById('local-file-warning');
 
             topicInput.value = activeNotifyTopic;
+            if (waInput) {
+                waInput.value = activeWhatsappProfile;
+            }
             webhookInput.value = activeWebhookUrl;
             shareInput.value = buildShareableLink();
             ntfyLink.href = `https://ntfy.sh/${encodeURIComponent(activeNotifyTopic)}`;
@@ -734,7 +806,9 @@
             document.getElementById('sender-setup-modal').classList.add('hidden');
         }
 
-        document.getElementById('secret-sender-trigger').addEventListener('click', openSenderSetupModal);
+        if (secretTriggerBtn) {
+            secretTriggerBtn.addEventListener('click', openSenderSetupModal);
+        }
         document.getElementById('close-setup-modal-btn').addEventListener('click', closeSenderSetupModal);
 
         document.getElementById('regenerate-topic-btn').addEventListener('click', () => {
@@ -742,6 +816,12 @@
             localStorage.setItem(STORAGE_TOPIC_KEY, activeNotifyTopic);
             syncSetupModalUI();
             startLiveEventListener();
+        });
+
+        document.getElementById('whatsapp-profile-input').addEventListener('input', (e) => {
+            activeWhatsappProfile = e.target.value.trim();
+            localStorage.setItem(STORAGE_WA_KEY, activeWhatsappProfile);
+            document.getElementById('share-url-input').value = buildShareableLink();
         });
 
         document.getElementById('webhook-url-input').addEventListener('input', (e) => {
@@ -765,7 +845,7 @@
             );
 
             setTimeout(() => {
-                statusEl.textContent = `✅ Test alert sent! Check your ntfy.sh tab or phone app.`;
+                statusEl.textContent = `✅ Test alert sent! Check your ntfy app or browser tab.`;
             }, 600);
         });
 
@@ -789,7 +869,7 @@
 
         /**
          * ============================================================================
-         * 2. LUSH WEB AUDIO API ROMANTIC PIANO & HARP SYNTHESIZER (NO EXTERNAL URLS)
+         * 3. WEB AUDIO API ROMANTIC PIANO & HARP SYNTHESIZER (NO EXTERNAL URLS)
          * ============================================================================
          */
         let audioCtx = null;
@@ -817,7 +897,6 @@
                 osc.type = isBass ? 'sine' : 'triangle';
                 osc.frequency.setValueAtTime(freq, now);
 
-                // Soft octave-up shimmer for harp/piano warmth
                 harmonic.type = 'sine';
                 harmonic.frequency.setValueAtTime(freq * 2, now);
 
@@ -838,9 +917,7 @@
                 harmonic.start(now);
                 osc.stop(now + duration + 0.08);
                 harmonic.stop(now + duration + 0.08);
-            } catch (e) {
-                // Fail silently if audio blocked
-            }
+            } catch (e) {}
         }
 
         function playClickHeartSparkle(isGrandFinale = false) {
@@ -872,7 +949,7 @@
             document.getElementById('audio-icon').textContent = '🎶';
             document.getElementById('audio-label').textContent = 'Melody On';
 
-            // Romantic Cmaj7 -> Am7 -> Fmaj7 -> G6 arpeggiated progression with warm bass roots
+            // Romantic Cmaj7 -> Am7 -> Fmaj7 -> G6 arpeggiated progression
             const progression = [
                 { note: 523.25, bass: 130.81 }, { note: 659.25 }, { note: 783.99 }, { note: 987.77 }, // Cmaj7
                 { note: 440.00, bass: 110.00 }, { note: 523.25 }, { note: 659.25 }, { note: 783.99 }, // Am7
@@ -912,7 +989,7 @@
 
         /**
          * ============================================================================
-         * 3. DREAMY LOVE-PINK PARTICLE SYSTEM & 30-SECOND SURROUND CELEBRATION
+         * 4. DREAMY LOVE-PINK PARTICLE SYSTEM & 30-SECOND SURROUND CELEBRATION
          * ============================================================================
          */
         const canvas = document.getElementById('love-canvas');
@@ -950,7 +1027,6 @@
                     : (isCelebration ? (Math.random() * 17 + 9) : (Math.random() * 12 + 6));
 
                 if (options.burstX !== undefined && options.burstY !== undefined) {
-                    // Radial burst from center or click
                     this.x = options.burstX;
                     this.y = options.burstY;
                     const angle = Math.random() * Math.PI * 2;
@@ -962,10 +1038,8 @@
                     this.decay = Math.random() * 0.011 + 0.0055;
                     this.isBurst = true;
                 } else {
-                    // Ambient or surrounding perimeter spawn
                     this.isBurst = false;
                     if (isCelebration && Math.random() < 0.48) {
-                        // Spawn along all 4 edges to surround the viewport in love pink
                         const edge = Math.floor(Math.random() * 4);
                         if (edge === 0) {
                             this.x = Math.random() * canvas.width;
@@ -989,7 +1063,6 @@
                             this.vy = (Math.random() - 0.5) * 2.5;
                         }
                     } else if (this.type === 'petal') {
-                        // Silk rose petals drift gently downward like a romantic breeze
                         this.x = Math.random() * canvas.width;
                         this.y = -20;
                         this.vx = (Math.random() - 0.5) * 1.6;
@@ -1074,7 +1147,6 @@
                     ctx.arc(0, 0, this.size, 0, Math.PI * 2);
                     ctx.fill();
                 } else {
-                    // Luminous Stardust Sparkle
                     const s = this.size * 0.52;
                     ctx.fillStyle = '#fff5f8';
                     ctx.shadowColor = '#ff4d6d';
@@ -1093,7 +1165,6 @@
             }
         }
 
-        // Seed initial gentle floating love-pink particles
         function initAmbientParticles() {
             particles = [];
             const initialCount = window.innerWidth < 640 ? 28 : 45;
@@ -1135,7 +1206,6 @@
             replayBtn.classList.add('hidden');
             statusText.textContent = customLabel || "Love-Pink Surrounding You Everywhere...";
 
-            // Boost ambient particle density for rich surrounding love-pink coverage
             const targetAmbient = window.innerWidth < 640 ? 65 : 115;
             while (particles.filter(p => !p.isBurst).length < targetAmbient) {
                 const p = new LoveParticle({ celebration: true });
@@ -1143,7 +1213,6 @@
                 particles.push(p);
             }
 
-            // Initial celebratory burst across screen center and corners
             spawnHeartBurst(canvas.width * 0.5, canvas.height * 0.45, 45);
             spawnHeartBurst(canvas.width * 0.15, canvas.height * 0.25, 22);
             spawnHeartBurst(canvas.width * 0.85, canvas.height * 0.25, 22);
@@ -1163,7 +1232,6 @@
                     replayBtn.classList.remove('hidden');
                     statusText.textContent = "Forever Love-Pink for Ahona ❤️";
 
-                    // Trim ambient particles back to gentle baseline
                     let nonBurstCount = 0;
                     const maxGentle = window.innerWidth < 640 ? 28 : 45;
                     particles = particles.filter(p => {
@@ -1175,7 +1243,6 @@
                     const secLeft = Math.ceil(remainingMs / 1000);
                     timerBadge.textContent = `${secLeft}s`;
 
-                    // Periodic gentle perimeter bursts during the 30 seconds
                     if (Math.random() < 0.35) {
                         const rx = Math.random() < 0.5 ? Math.random() * (canvas.width * 0.25) : canvas.width - Math.random() * (canvas.width * 0.25);
                         const ry = Math.random() * canvas.height;
@@ -1189,12 +1256,11 @@
             playClickHeartSparkle();
             triggerThirtySecondLoveSurround(
                 hasAcceptedProposal
-                    ? "YES! Forever Love ❤️"
+                    ? "You Said YES! Forever Love-Pink ❤️"
                     : "Love-Pink Surrounding You Everywhere..."
             );
         });
 
-        // Main Canvas Animation Loop
         function animateParticles() {
             ctx.clearRect(0, 0, canvas.width, canvas.height);
             particles = particles.filter(p => {
@@ -1207,7 +1273,7 @@
 
         /**
          * ============================================================================
-         * 4. STEP-BY-STEP INTERACTIVE RENDERING & GRAND PROPOSAL LOGIC
+         * 5. STEP-BY-STEP INTERACTIVE RENDERING & GRAND PROPOSAL LOGIC
          * ============================================================================
          */
         function updateProgressIndicators(stepIndex) {
@@ -1229,7 +1295,7 @@
 
             const card = document.getElementById('story-card');
             card.classList.remove('step-enter');
-            void card.offsetWidth; // Force reflow for smooth animation restart
+            void card.offsetWidth;
             card.classList.add('step-enter');
 
             const cornerFiligreeHtml = `
@@ -1273,7 +1339,6 @@
                 `;
 
                 document.getElementById('next-step-btn').addEventListener('click', (e) => {
-                    // Auto-start gentle romantic melody on first interaction if not already started
                     if (stepIndex === 0 && !isMusicPlaying) {
                         startRomanticMelody();
                     }
@@ -1282,13 +1347,12 @@
                     const rect = e.currentTarget.getBoundingClientRect();
                     spawnHeartBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 26);
 
-                    // Silent milestone notifications as Ahona reads through each chapter
                     const nextIdx = stepIndex + 1;
                     if (nextIdx === 1) {
                         sendSilentNotification(
                             'chapter_1',
-                            '✨ Ahona broke the seal & started reading!',
-                            'She opened your letter and is reading Chapter I (Badminton memory).',
+                            '✨ Ahona opened your heart & started reading!',
+                            'She is reading Chapter I (Badminton memory).',
                             'default',
                             'sparkles,heart'
                         );
@@ -1312,7 +1376,6 @@
         function renderGrandFinale(card, cornerFiligreeHtml = '') {
             card.classList.add('finale-glow');
 
-            // Silent alert when Ahona reaches the final love letter & proposal question
             sendSilentNotification(
                 'finale_reached',
                 '💗 Ahona reached your final love letter!',
@@ -1321,7 +1384,7 @@
                 'love_letter,heartpulse'
             );
 
-            // Automatically start the 30-second love-pink surrounding celebration upon reaching the proposal!
+            // Automatically start the 30-second surrounding love-pink celebration!
             triggerThirtySecondLoveSurround("30s of Pure Love Pink Surrounding You...");
 
             card.innerHTML = `
@@ -1379,7 +1442,6 @@
                 hasAcceptedProposal = true;
                 playClickHeartSparkle(true);
 
-                // Urgent high-priority push notification when Ahona clicks YES!
                 sendSilentNotification(
                     'said_yes',
                     '💍💖 SHE SAID YES! Ahona clicked YES, FOREVER!',
@@ -1391,29 +1453,76 @@
                 const rect = e.currentTarget.getBoundingClientRect();
                 spawnHeartBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 65);
 
-                // Re-trigger and intensify the full 30-second surrounding love-pink celebration!
-                triggerThirtySecondLoveSurround("She Said YES! Forever Starts Now, Ahona ❤️");
+                // Intensify and restart the full 30-second surrounding love-pink celebration!
+                triggerThirtySecondLoveSurround("You Said YES! Forever Starts Now, Ahona ❤️");
+
+                const whatsappUrl = getWhatsAppRedirectUrl();
+                let secondsRemaining = 15;
 
                 const actionArea = document.getElementById('proposal-action-area');
                 actionArea.innerHTML = `
                     <div class="step-enter rounded-2xl bg-gradient-to-r from-rose-500 via-pink-500 to-rose-500 text-white p-5 sm:p-6 shadow-xl border-2 border-pink-200">
                         <div class="text-3xl sm:text-4xl mb-2 heart-beat">💑💖💍</div>
-                        <h3 class="font-serif-elegant text-xl sm:text-2xl font-bold mb-1">
-                            Forever Starts Now, Ahona ❤️
+                        <h3 class="font-serif-elegant text-xl sm:text-2xl font-bold mb-1.5">
+                            You Said YES! Forever Starts Now, Ahona ❤️
                         </h3>
-                        <p class="font-poetic text-base sm:text-lg italic text-pink-100">
-                            You just made me the luckiest soul in every universe. I love you endlessly, my Ahona!
+                        <p class="font-poetic text-base sm:text-lg italic text-pink-100 mb-4">
+                            From that first glance in our second semester while playing badminton to this exact moment, you have made me the happiest soul alive. Always you, only you, forever you.
                         </p>
+
+                        <!-- 15-Second Automatic Redirect to Direct WhatsApp Profile -->
+                        <div class="rounded-xl bg-white/15 backdrop-blur-sm border border-pink-200/60 p-3.5 mb-3">
+                            <p id="whatsapp-countdown-text" class="text-xs sm:text-sm font-semibold text-white tracking-wide">
+                                Opening WhatsApp in <span id="whatsapp-seconds" class="inline-block bg-white text-rose-700 font-bold px-2 py-0.5 rounded-full mx-0.5">15s</span>...
+                            </p>
+                            <div class="w-full bg-rose-900/40 h-1.5 rounded-full overflow-hidden mt-2.5">
+                                <div id="whatsapp-progress-bar" class="bg-white h-full rounded-full transition-all duration-1000 ease-linear" style="width: 100%;"></div>
+                            </div>
+                        </div>
+
+                        <a id="open-whatsapp-now-btn" href="${whatsappUrl}" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm sm:text-base px-6 py-3 rounded-full shadow-lg border border-emerald-200/70 transition transform hover:scale-105 cursor-pointer">
+                            <span>Open WhatsApp Now 💬</span>
+                        </a>
                     </div>
                 `;
+
+                if (whatsappRedirectInterval) {
+                    clearInterval(whatsappRedirectInterval);
+                }
+
+                whatsappRedirectInterval = setInterval(() => {
+                    secondsRemaining--;
+                    const secSpan = document.getElementById('whatsapp-seconds');
+                    const progressBar = document.getElementById('whatsapp-progress-bar');
+                    const countdownText = document.getElementById('whatsapp-countdown-text');
+
+                    if (secondsRemaining > 0) {
+                        if (secSpan) secSpan.textContent = `${secondsRemaining}s`;
+                        if (progressBar) progressBar.style.width = `${(secondsRemaining / 15) * 100}%`;
+                    } else {
+                        clearInterval(whatsappRedirectInterval);
+                        if (progressBar) progressBar.style.width = '0%';
+                        if (countdownText) {
+                            countdownText.innerHTML = `Opening WhatsApp now... 💖`;
+                        }
+                        sendSilentNotification(
+                            'whatsapp_redirect',
+                            '💬 Ahona is opening your WhatsApp profile!',
+                            'The 15-second celebration timer finished and she is being redirected to your WhatsApp profile.',
+                            'high',
+                            'speech_balloon,heart'
+                        );
+                        window.location.href = whatsappUrl;
+                    }
+                }, 1000);
             });
 
-            // Playful "Let me think..." button interaction
             const playfulPhrases = [
                 "Are you sure? Look at my heart! 🥺",
                 "My heart only knows Ahona! 💕",
                 "Even the stars say we belong together ✨",
-                "My heart already says YES! 💕"
+                "Yes, of course! 💕"
             ];
 
             playfulBtn.addEventListener('click', () => {
@@ -1427,13 +1536,13 @@
                 } else {
                     playfulBtn.style.transform = 'translate(0, 0)';
                     playfulBtn.className = 'btn-love w-full sm:w-auto px-7 py-4 rounded-full font-bold text-base sm:text-lg cursor-pointer';
-                    playfulBtn.textContent = "My heart already says YES! 💕";
+                    playfulBtn.textContent = "Yes, of course! 💕";
                     playfulBtn.onclick = () => yesBtn.click();
                 }
             });
         }
 
-        // Allow tapping anywhere in the background to spawn cute floating love-pink hearts
+        // Tapping anywhere in the background spawns cute floating love-pink hearts
         document.addEventListener('click', (e) => {
             if (e.target.closest('button')) return;
             spawnHeartBurst(e.clientX, e.clientY, 10);
@@ -1448,7 +1557,6 @@
             if (isSetupMode) {
                 openSenderSetupModal();
             } else {
-                // Immediately notify you the exact second Ahona opens the website!
                 sendSilentNotification(
                     'opened_link',
                     '💌 Ahona just opened your proposal website!',
